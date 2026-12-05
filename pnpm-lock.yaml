@@ -13,8 +13,8 @@ importers:
         version: 10.6.0
     devDependencies:
       '@types/node':
-        specifier: ^22.13.0
-        version: 22.20.2
+        specifier: ^22.20.5
+        version: 22.20.5
       '@typescript-eslint/eslint-plugin':
         specifier: ^7.18.0
         version: 7.18.0(@typescript-eslint/parser@7.18.0(eslint@8.57.1)(typescript@5.9.3))(eslint@8.57.1)(typescript@5.9.3)
@@ -38,7 +38,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^5.0.0
-        version: 5.0.0(@types/node@22.20.2)(vite@7.3.6(@types/node@22.20.2)(tsx@4.23.13))
+        version: 5.0.0(@types/node@22.20.5)(vite@7.3.6(@types/node@22.20.5)(tsx@4.23.13))
 
   packages/demo-runner:
     dependencies:
@@ -110,8 +110,8 @@ importers:
         version: 8.21.3
     devDependencies:
       '@types/node':
-        specifier: ^22.13.0
-        version: 22.20.2
+        specifier: ^22.20.5
+        version: 22.20.5
       '@types/react':
         specifier: ^19.0.0
         version: 19.3.0
@@ -135,14 +135,14 @@ importers:
         version: 10.6.0
     devDependencies:
       '@types/node':
-        specifier: ^22.13.0
-        version: 22.20.2
+        specifier: ^22.20.5
+        version: 22.20.5
       typescript:
         specifier: ^5.7.3
         version: 5.9.3
       vitest:
         specifier: ^5.0.0
-        version: 5.0.0(@types/node@22.20.2)(vite@7.3.6(@types/node@22.20.2)(tsx@4.23.13))
+        version: 5.0.0(@types/node@22.20.5)(vite@7.3.6(@types/node@22.20.5)(tsx@4.23.13))
 
   packages/hypothesis-engine:
     dependencies:
@@ -163,14 +163,14 @@ importers:
         version: 10.6.0
     devDependencies:
       '@types/node':
-        specifier: ^22.13.0
-        version: 22.20.2
+        specifier: ^22.20.5
+        version: 22.20.5
       typescript:
         specifier: ^5.7.3
         version: 5.9.3
       vitest:
         specifier: ^5.0.0
-        version: 5.0.0(@types/node@22.20.2)(vite@7.3.6(@types/node@22.20.2)(tsx@4.23.13))
+        version: 5.0.0(@types/node@22.20.5)(vite@7.3.6(@types/node@22.20.5)(tsx@4.23.13))
 
   packages/market-data:
     dependencies:
@@ -185,8 +185,8 @@ importers:
         version: 8.21.3
     devDependencies:
       '@types/node':
-        specifier: ^22.13.0
-        version: 22.20.2
+        specifier: ^22.20.5
+        version: 22.20.5
       '@types/ws':
         specifier: ^8.5.13
         version: 8.18.1
@@ -195,7 +195,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^5.0.0
-        version: 5.0.0(@types/node@22.20.2)(vite@7.3.6(@types/node@22.20.2)(tsx@4.23.13))
+        version: 5.0.0(@types/node@22.20.5)(vite@7.3.6(@types/node@22.20.5)(tsx@4.23.13))
 
   packages/market-events:
     dependencies:
@@ -204,14 +204,14 @@ importers:
         version: 10.6.0
     devDependencies:
       '@types/node':
-        specifier: ^22.13.0
-        version: 22.20.2
+        specifier: ^22.20.5
+        version: 22.20.5
       typescript:
         specifier: ^5.7.3
         version: 5.9.3
       vitest:
         specifier: ^5.0.0
-        version: 5.0.0(@types/node@22.20.2)(vite@7.3.6(@types/node@22.20.2)(tsx@4.23.13))
+        version: 5.0.0(@types/node@22.20.5)(vite@7.3.6(@types/node@22.20.5)(tsx@4.23.13))
 
   packages/market-features:
     dependencies:
@@ -223,14 +223,14 @@ importers:
         version: 10.6.0
     devDependencies:
       '@types/node':
-        specifier: ^22.13.0
-        version: 22.20.2
+        specifier: ^22.20.5
+        version: 22.20.5
       typescript:
         specifier: ^5.7.3
         version: 5.9.3
       vitest:
         specifier: ^5.0.0
-        version: 5.0.0(@types/node@22.20.2)(vite@7.3.6(@types/node@22.20.2)(tsx@4.23.13))
+        version: 5.0.0(@types/node@22.20.5)(vite@7.3.6(@types/node@22.20.5)(tsx@4.23.13))
 
   packages/market-intelligence-api:
     dependencies:
@@ -263,14 +263,14 @@ importers:
         version: 10.6.0
     devDependencies:
       '@types/node':
-        specifier: ^22.13.0
-        version: 22.20.2
+        specifier: ^22.20.5
+        version: 22.20.5
       typescript:
         specifier: ^5.7.3
         version: 5.9.3
       vitest:
         specifier: ^5.0.0
-        version: 5.0.0(@types/node@22.20.2)(vite@7.3.6(@types/node@22.20.2)(tsx@4.23.13))
+        version: 5.0.0(@types/node@22.20.5)(vite@7.3.6(@types/node@22.20.5)(tsx@4.23.13))
 
   packages/market-research:
     dependencies:
@@ -285,14 +285,14 @@ importers:
         version: 10.6.0
     devDependencies:
       '@types/node':
-        specifier: ^22.13.0
-        version: 22.20.2
+        specifier: ^22.20.5
+        version: 22.20.5
       typescript:
         specifier: ^5.7.3
         version: 5.9.3
       vitest:
         specifier: ^5.0.0
-        version: 5.0.0(@types/node@22.20.2)(vite@7.3.6(@types/node@22.20.2)(tsx@4.23.13))
+        version: 5.0.0(@types/node@22.20.5)(vite@7.3.6(@types/node@22.20.5)(tsx@4.23.13))
 
   packages/market-state:
     dependencies:
@@ -313,14 +313,14 @@ importers:
         version: 10.6.0
     devDependencies:
       '@types/node':
-        specifier: ^22.13.0
-        version: 22.20.2
+        specifier: ^22.20.5
+        version: 22.20.5
       typescript:
         specifier: ^5.7.3
         version: 5.9.3
       vitest:
         specifier: ^5.0.0
-        version: 5.0.0(@types/node@22.20.2)(vite@7.3.6(@types/node@22.20.2)(tsx@4.23.13))
+        version: 5.0.0(@types/node@22.20.5)(vite@7.3.6(@types/node@22.20.5)(tsx@4.23.13))
 
   packages/market-stream:
     dependencies:
@@ -338,14 +338,14 @@ importers:
         version: 10.6.0
     devDependencies:
       '@types/node':
-        specifier: ^22.13.0
-        version: 22.20.2
+        specifier: ^22.20.5
+        version: 22.20.5
       typescript:
         specifier: ^5.7.3
         version: 5.9.3
       vitest:
         specifier: ^5.0.0
-        version: 5.0.0(@types/node@22.20.2)(vite@7.3.6(@types/node@22.20.2)(tsx@4.23.13))
+        version: 5.0.0(@types/node@22.20.5)(vite@7.3.6(@types/node@22.20.5)(tsx@4.23.13))
 
   packages/negative-evidence-system:
     dependencies:
@@ -357,8 +357,8 @@ importers:
         version: link:../market-research
     devDependencies:
       '@types/node':
-        specifier: ^22.13.0
-        version: 22.20.2
+        specifier: ^22.20.5
+        version: 22.20.5
       decimal.js:
         specifier: ^10.4.3
         version: 10.6.0
@@ -367,7 +367,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^5.0.0
-        version: 5.0.0(@types/node@22.20.2)(vite@7.3.6(@types/node@22.20.2)(tsx@4.23.13))
+        version: 5.0.0(@types/node@22.20.5)(vite@7.3.6(@types/node@22.20.5)(tsx@4.23.13))
 
   packages/regime-engine:
     dependencies:
@@ -382,14 +382,14 @@ importers:
         version: 10.6.0
     devDependencies:
       '@types/node':
-        specifier: ^22.13.0
-        version: 22.20.2
+        specifier: ^22.20.5
+        version: 22.20.5
       typescript:
         specifier: ^5.7.3
         version: 5.9.3
       vitest:
         specifier: ^5.0.0
-        version: 5.0.0(@types/node@22.20.2)(vite@7.3.6(@types/node@22.20.2)(tsx@4.23.13))
+        version: 5.0.0(@types/node@22.20.5)(vite@7.3.6(@types/node@22.20.5)(tsx@4.23.13))
 
   packages/research-agent:
     dependencies:
@@ -416,14 +416,14 @@ importers:
         specifier: ^1.3.0
         version: 1.3.0(zod@3.25.76)
       '@types/node':
-        specifier: ^22.13.0
-        version: 22.20.2
+        specifier: ^22.20.5
+        version: 22.20.5
       typescript:
         specifier: ^5.7.3
         version: 5.9.3
       vitest:
         specifier: ^5.0.0
-        version: 5.0.0(@types/node@22.20.2)(vite@7.3.6(@types/node@22.20.2)(tsx@4.23.13))
+        version: 5.0.0(@types/node@22.20.5)(vite@7.3.6(@types/node@22.20.5)(tsx@4.23.13))
 
   packages/research-memory:
     dependencies:
@@ -435,14 +435,14 @@ importers:
         version: link:../strategy-discovery
     devDependencies:
       '@types/node':
-        specifier: ^22.13.0
-        version: 22.20.2
+        specifier: ^22.20.5
+        version: 22.20.5
       typescript:
         specifier: ^5.7.3
         version: 5.9.3
       vitest:
         specifier: ^5.0.0
-        version: 5.0.0(@types/node@22.20.2)(vite@7.3.6(@types/node@22.20.2)(tsx@4.23.13))
+        version: 5.0.0(@types/node@22.20.5)(vite@7.3.6(@types/node@22.20.5)(tsx@4.23.13))
 
   packages/strategy-discovery:
     dependencies:
@@ -466,14 +466,14 @@ importers:
         version: 10.6.0
     devDependencies:
       '@types/node':
-        specifier: ^22.13.0
-        version: 22.20.2
+        specifier: ^22.20.5
+        version: 22.20.5
       typescript:
         specifier: ^5.7.3
         version: 5.9.3
       vitest:
         specifier: ^5.0.0
-        version: 5.0.0(@types/node@22.20.2)(vite@7.3.6(@types/node@22.20.2)(tsx@4.23.13))
+        version: 5.0.0(@types/node@22.20.5)(vite@7.3.6(@types/node@22.20.5)(tsx@4.23.13))
 
   packages/strategy-registry:
     dependencies:
@@ -482,14 +482,14 @@ importers:
         version: link:../strategy-discovery
     devDependencies:
       '@types/node':
-        specifier: ^22.13.0
-        version: 22.20.2
+        specifier: ^22.20.5
+        version: 22.20.5
       typescript:
         specifier: ^5.7.3
         version: 5.9.3
       vitest:
         specifier: ^5.0.0
-        version: 5.0.0(@types/node@22.20.2)(vite@7.3.6(@types/node@22.20.2)(tsx@4.23.13))
+        version: 5.0.0(@types/node@22.20.5)(vite@7.3.6(@types/node@22.20.5)(tsx@4.23.13))
 
 packages:
 
@@ -881,8 +881,8 @@ packages:
   '@types/estree@1.0.9':
     resolution: {integrity: sha512-GhdPgy1el4/ImP05X05Uw4cw2/M93BCUmnEvWZNStlCzEKME4Fkk+YpoA5OiHNQmoS7Cafb8Xa3Pya8m1Qrzeg==}
 
-  '@types/node@22.20.2':
-    resolution: {integrity: sha512-xlvWf4Vs9n1PEVYwP1n4vvG07M6y8WgvJ2t0vbrWTmijsIHp1cS+uJ2kMIRdY3nHZK0nCYKrPeD171+SzF4/zw==}
+  '@types/node@22.20.5':
+    resolution: {integrity: sha512-U2+DNr+wSjpsTS/wZGYHq7GcwfuSmKiKvoPvK22zwTlRhU91yOniN4qRR5KhIjvif7ysw/dz/hKmfDH0Ris4aA==}
 
   '@types/react@19.3.0':
     resolution: {integrity: sha512-N0rFCuH9YoxG9/m61l9MfpJKfmLOVU0em7ipIz6TRgSSkvReLB9vL85GB+yr8Bs5leqpvg96JSwF4ZS1s4viQg==}
@@ -2003,7 +2003,7 @@ snapshots:
 
   '@types/estree@1.0.9': {}
 
-  '@types/node@22.20.2':
+  '@types/node@22.20.5':
     dependencies:
       undici-types: 6.21.0
 
@@ -2013,7 +2013,7 @@ snapshots:
 
   '@types/ws@8.18.1':
     dependencies:
-      '@types/node': 22.20.2
+      '@types/node': 22.20.5
 
   '@typescript-eslint/eslint-plugin@7.18.0(@typescript-eslint/parser@7.18.0(eslint@8.57.1)(typescript@5.9.3))(eslint@8.57.1)(typescript@5.9.3)':
     dependencies:
@@ -2098,14 +2098,14 @@ snapshots:
 
   '@ungap/structured-clone@1.4.0': {}
 
-  '@vitest/mocker@5.0.0(vite@7.3.6(@types/node@22.20.2)(tsx@4.23.13))':
+  '@vitest/mocker@5.0.0(vite@7.3.6(@types/node@22.20.5)(tsx@4.23.13))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.0.0
       estree-walker: 3.0.3
       magic-string: 1.3.1
     optionalDependencies:
-      vite: 7.3.6(@types/node@22.20.2)(tsx@4.23.13)
+      vite: 7.3.6(@types/node@22.20.5)(tsx@4.23.13)
 
   '@vitest/spy@5.0.0': {}
 
@@ -2756,7 +2756,7 @@ snapshots:
     dependencies:
       punycode: 2.3.1
 
-  vite@7.3.6(@types/node@22.20.2)(tsx@4.23.13):
+  vite@7.3.6(@types/node@22.20.5)(tsx@4.23.13):
     dependencies:
       esbuild: 0.28.2
       fdir: 6.5.0(picomatch@4.0.7)
@@ -2765,14 +2765,14 @@ snapshots:
       rollup: 4.64.2
       tinyglobby: 0.2.17
     optionalDependencies:
-      '@types/node': 22.20.2
+      '@types/node': 22.20.5
       fsevents: 2.3.3
       tsx: 4.23.13
 
-  vitest@5.0.0(@types/node@22.20.2)(vite@7.3.6(@types/node@22.20.2)(tsx@4.23.13)):
+  vitest@5.0.0(@types/node@22.20.5)(vite@7.3.6(@types/node@22.20.5)(tsx@4.23.13)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.0.0(vite@7.3.6(@types/node@22.20.2)(tsx@4.23.13))
+      '@vitest/mocker': 5.0.0(vite@7.3.6(@types/node@22.20.5)(tsx@4.23.13))
       chai: 6.2.2
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -2783,10 +2783,10 @@ snapshots:
       tinybench: 6.1.4
       tinyexec: 1.3.0
       tinyglobby: 0.2.17
-      vite: 7.3.6(@types/node@22.20.2)(tsx@4.23.13)
+      vite: 7.3.6(@types/node@22.20.5)(tsx@4.23.13)
       why-is-node-running: 2.3.0
     optionalDependencies:
-      '@types/node': 22.20.2
+      '@types/node': 22.20.5
     transitivePeerDependencies:
       - msw
 
