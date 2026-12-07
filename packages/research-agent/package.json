@@ -35,7 +35,7 @@
   },
   "devDependencies": {
     "@nemesis-oss/ollama-sdk": "^1.7.0",
-    "@types/node": "^22.20.5",
+    "@types/node": "^22.20.7",
     "typescript": "^5.7.3",
     "vitest": "^5.0.3"
   }
